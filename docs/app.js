@@ -12,7 +12,7 @@ const agenda = document.getElementById('agenda');
 const title = document.getElementById('agenda-title');
 const reset = document.getElementById('all-events');
 function showDay(day = null) {
-  title.textContent = day ? `9 月 ${day} 日的事项` : '本月接下来的事项';
+  title.textContent = day ? `10 月 ${day} 日的事项` : '本月接下来的事项';
   reset.hidden = day === null;
   grid.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(Number(b.dataset.day) === day)));
   const selected = day ? events.filter(e => e.day === day) : events;
@@ -22,7 +22,7 @@ function showDay(day = null) {
   }
   selected.forEach(e => {
     const row = document.createElement('div'); row.className = 'agenda-row';
-    const date = document.createElement('span'); date.className = 'agenda-date'; date.textContent = `9.${e.day}`;
+    const date = document.createElement('span'); date.className = 'agenda-date'; date.textContent = `10.${e.day}`;
     const content = document.createElement('div');
     const label = document.createElement('strong'); label.textContent = e.title;
     const meta = document.createElement('small'); meta.textContent = `${e.time} · ${e.kind}`;
@@ -31,12 +31,12 @@ function showDay(day = null) {
     row.append(date, content, dot); agenda.append(row);
   });
 }
-const blank = document.createElement('span'); blank.className = 'blank'; grid.append(blank);
-for (let day = 1; day <= 30; day++) {
+for (let i = 0; i < 3; i++) { const blank = document.createElement('span'); blank.className = 'blank'; grid.append(blank); }
+for (let day = 1; day <= 31; day++) {
   const b = document.createElement('button'); b.type = 'button'; b.textContent = day; b.dataset.day = day;
   const hasEvent = events.some(e => e.day === day);
   b.className = (day === 22 ? 'today ' : '') + (hasEvent ? 'has-event' : '');
-  b.setAttribute('aria-label', `示例 9 月 ${day} 日${hasEvent ? '，有事项' : ''}`);
+  b.setAttribute('aria-label', `示例 10 月 ${day} 日${hasEvent ? '，有事项' : ''}`);
   b.addEventListener('click', () => showDay(day)); grid.append(b);
 }
 reset.addEventListener('click', () => showDay());
@@ -53,6 +53,8 @@ async function refreshDownloadLinks() {
     if (!response.ok) return;
     const release = await response.json();
     if (release.draft || release.prerelease || !Array.isArray(release.assets)) return;
+    const build = /-build(\d+)$/.exec(release.tag_name || '');
+    if (!build || Number(build[1]) < 255) return;
     const installer = release.assets.find(asset => /^PiReminder-.*-AppleSilicon\.dmg$/.test(asset.name));
     if (!installer) return;
     const url = new URL(installer.browser_download_url);
