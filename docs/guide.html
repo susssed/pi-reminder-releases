@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="zh-CN" data-skin="spatial-air">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>8 秒新手实录 · π助手</title>
+<meta name="description" content="π助手 1.10 快节奏实录教程：每节 8 秒左右，静音配顶部步骤条与章节跳转，涵盖软件内置 9 节主课与 2 节进阶专题。">
+<meta name="theme-color" content="#f3f4f6">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="styles.css">
+<script>
+window.PI_GUIDE_LESSONS = [
+  {
+    id: 'orb',
+    group: 'App 内置 9 节主课',
+    title: '认识悬浮球',
+    subtitle: '双击打开四叶草；拖到屏幕边缘松手缩成小 π。',
+    location: '设置 → 外观与悬浮球 / 四叶草',
+    chapters: [{ seconds: 0, title: '桌面常驻 π 球' }, { seconds: 2.6, title: '双击原地展开四叶草' }, { seconds: 5.4, title: '拖到边缘松手缩成小 π' }],
+    notes: [
+      ['点击和双击不同', '双击展开四叶草；单击动作可在设置中自定义，四叶草中心按住可拖动位置。'],
+      ['边缘吸附缩小', '开启“拖到边缘时吸附缩小”后，拖到边缘松手才缩小；点击小 π 即原位恢复。']
+    ]
+  },
+  {
+    id: 'clipboard',
+    group: 'App 内置 9 节主课',
+    title: '剪贴板与常用信息',
+    subtitle: '检索近期复制内容，调用常用主体连填队列。',
+    location: '顶栏 → 剪贴板；四叶草 → 悬浮剪贴板卡片栏',
+    chapters: [{ seconds: 0, title: '呼出加密剪贴板卡片栏' }, { seconds: 2.6, title: '展开搜索即时筛选' }, { seconds: 5.4, title: '双击或回车直接复用' }],
+    notes: [
+      ['按需开启记录', '设置 → 剪贴板开启后才记录新复制内容，支持随时暂停与排除密码管理器。'],
+      ['自动粘贴或 ⌘V', '已允许辅助功能时可自动粘贴；否则点目标框按 ⌘V，历史记录保持不变。']
+    ]
+  },
+  {
+    id: 'independentShelf',
+    group: 'App 内置 9 节主课',
+    title: 'π 液态胶囊（收起与展宽）',
+    subtitle: '有文件时原地长出极窄胶囊柱，悬停 0.15s 向内展宽。',
+    location: '设置 → 文件暂存；桌面统一 π 锚点',
+    chapters: [{ seconds: 0, title: '空架仅保留一个 π 球' }, { seconds: 2.6, title: '拖入文件原地长出极窄胶囊柱' }, { seconds: 5.3, title: '悬停 0.15 秒向内侧展宽' }],
+    notes: [
+      ['唯一桌面锚点', '空架为 π 球，有文件长成极窄图标胶囊柱，拖空自动缩回 π 球。'],
+      ['直投默认复制', '直投胶囊保留原件不动；拖出按住 ⌥ 可强制复制。']
+    ]
+  },
+  {
+    id: 'cloverShelf',
+    group: 'App 内置 9 节主课',
+    title: 'π 液态胶囊（四叶草分流）',
+    subtitle: '拖起文件光标旁小 π 就近接驾，停顿展开四叶草分流。',
+    location: '设置 → 四叶草 / 文件暂存',
+    chapters: [{ seconds: 0, title: '拖起文件，小 π 光标旁就近接驾' }, { seconds: 2.6, title: '停顿展开四叶草分流' }, { seconds: 5.4, title: '松手落入胶囊，来源清楚不误删' }],
+    notes: [
+      ['剪切需停留确认', '复制暂存保留原件；剪切须经四叶草剪切区停留确认防误移。'],
+      ['移出可找回', '交付结果不明时保留卡片；已移出记录可随时从「已移出」找回。']
+    ]
+  },
+  {
+    id: 'capture',
+    group: 'App 内置 9 节主课',
+    title: '记下一件事',
+    subtitle: '输入一句话拆解时间与语义胶囊，核对后再选保存去向。',
+    location: '四叶草 → 记事；菜单栏快速新建',
+    chapters: [{ seconds: 0, title: '打开随手记小窗' }, { seconds: 2.5, title: '输入一句话自动拆解时间' }, { seconds: 5.3, title: '语义胶囊与双日期红线核对' }],
+    notes: [
+      ['先留本机草稿', '缺失或含糊的时间由你补齐，核对后再写入目标日历。'],
+      ['支持拖入附件', '可拖入或粘贴 PDF、图片，识别结果仍须对照原文核对。']
+    ]
+  },
+  {
+    id: 'calendar',
+    group: 'App 内置 9 节主课',
+    title: '日历与安排',
+    subtitle: '月历与周历切换、红线防误改、文书核对后再入历。',
+    location: '顶栏 → 日历 / 导入记录',
+    chapters: [{ seconds: 0, title: '月历全局定位与右侧详情' }, { seconds: 2.8, title: '切换周视图掌控时间块' }, { seconds: 5.4, title: '文书导入先核对再入历' }],
+    notes: [
+      ['两端分别回读', '苹果与飞书分别记录同步结果与外部标识，状态不明先核对。'],
+      ['识别不等于入历', '导入文书须先核对事项与重复项，确认后再手动添加。']
+    ]
+  },
+  {
+    id: 'ocr',
+    group: 'App 内置 9 节主课',
+    title: 'OCR 取字与截图',
+    subtitle: '区域截图、滚动长图、框选取字与 MP4/GIF 闪录。',
+    location: '工具 → 截图取字；四叶草 → OCR 取字',
+    chapters: [{ seconds: 0, title: '启动区域截图、长图与 OCR 取字' }, { seconds: 2.8, title: '对照原图核对数字与日期' }, { seconds: 5.4, title: '纯文本或表格格式按需复制' }],
+    notes: [
+      ['数字对照原图', '姓名、金额、案号与换行核对后再使用，支持纯文本与表格复制。'],
+      ['隐私边界清晰', '桌面卡片录屏自动排除；云端 OCR 仅在当次授权后上传。']
+    ]
+  },
+  {
+    id: 'tools',
+    group: 'App 内置 9 节主课',
+    title: '计算与文件工具',
+    subtitle: '四大法律费用、法定期间推算与一键生成 A4 PDF 预估单。',
+    location: '顶栏 → 工具；四叶草 → 实用工具',
+    chapters: [{ seconds: 0, title: '四大法律费用确定性测算' }, { seconds: 2.8, title: '法定期间与顺延参考推算' }, { seconds: 5.4, title: '一键输出 A4 预估单入暂存架' }],
+    notes: [
+      ['分类独立核算', '过程表同步写入纯文本与 HTML 表格剪贴板，贴进 Word 零乱码。'],
+      ['原件不动', '多 PDF 合并、拆页、图片转 PDF 与重命名均保留原文件。']
+    ]
+  },
+  {
+    id: 'connections',
+    group: 'App 内置 9 节主课',
+    title: '按需连接与外观',
+    subtitle: '按需连接苹果／飞书日历，随时切换 4 大家族 24 套皮肤。',
+    location: '设置 → 日历与提醒 / 隐私 / 外观',
+    chapters: [{ seconds: 0, title: '按需连接苹果与飞书日历' }, { seconds: 2.8, title: '本机优先与明确授权边界' }, { seconds: 5.4, title: '4 大家族 24 套皮肤随心切换' }],
+    notes: [
+      ['可纯本机使用', '无需登录云端账号；需要手机同步时选 iCloud 日历即可。'],
+      ['24 套皮肤全端联动', '高对比与减弱透明度自动回退清晰实色底与实线边界。']
+    ]
+  },
+  {
+    id: 'projects',
+    group: '1.10 网页进阶专题',
+    title: '项目台账与工时单',
+    subtitle: 'Excel／WPS 案件表导入，专注回填工时并一键出周报。',
+    location: '顶栏 → 项目 / 番茄专注 / 摘要与回顾',
+    chapters: [{ seconds: 0, title: '项目与案件台账统一归口' }, { seconds: 2.9, title: '番茄专注自动回填项目工时' }, { seconds: 5.5, title: '一键复制周报与导出工时单' }],
+    notes: [
+      ['专注防串账', '单段专注按场次幂等回填项目；中途转案自动进「归属待核」。'],
+      ['顺延不碰红线', '摘要页批量处理普通逾期待办时，硬截止红线与外部日历保持不动。']
+    ]
+  },
+  {
+    id: 'commandPalette',
+    group: '1.10 网页进阶专题',
+    title: '⌘K 全域智能指挥舱',
+    subtitle: '搜功能、案号与暂存文件，敲命令瞬算规费与期间。',
+    location: '任意窗口按下 ⌘K',
+    chapters: [{ seconds: 0, title: '按下 ⌘K 全域直达万物' }, { seconds: 2.6, title: '输入 fee 350000 瞬算规费' }, { seconds: 5.4, title: '输入 p 2026-05-01 +15d 推算期间' }],
+    notes: [
+      ['四类快捷指令', '支持 > 记任务、f 25 开专注、p 日期 +15d、fee 金额 速算规费。'],
+      ['键盘流直达', '↑↓ 选择、⌘1–⌘9 编号直达，期间草稿默认只存本机。']
+    ]
+  }
+];
+</script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+
+<header class="site-header" role="banner">
+  <a class="brand" href="index.html" aria-label="返回 π助手首页">
+    <span class="brand-orb" aria-hidden="true">π</span>
+    <span>π助手</span>
+  </a>
+
+  <nav class="nav-links" aria-label="主导航">
+    <a href="index.html#redline">核心体验</a>
+    <a href="index.html#offline">本地离线</a>
+    <a href="guide.html" aria-current="page">8 秒实录</a>
+  </nav>
+
+  <div class="header-actions">
+    <div class="skin-dots" role="group" aria-label="切换皮肤">
+      <button type="button" class="skin-dot-btn" data-skin-set="spatial-air" aria-pressed="true" title="空间净界" style="background:#e9eef4;"></button>
+      <button type="button" class="skin-dot-btn" data-skin-set="claude-paper" aria-pressed="false" title="人文纸墨" style="background:#f3e8da;"></button>
+      <button type="button" class="skin-dot-btn" data-skin-set="linear-dark" aria-pressed="false" title="精密暗仪" style="background:#1c1d24;"></button>
+      <button type="button" class="skin-dot-btn" data-skin-set="chambers" aria-pressed="false" title="庭审深海" style="background:#172b48;"></button>
+    </div>
+    <a class="btn btn-primary btn-sm" href="https://github.com/susssed/pi-reminder-releases/releases/latest" target="_blank" rel="noopener noreferrer">下载</a>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <section class="guide-hero" aria-labelledby="guide-title">
+    <h1 id="guide-title">8 秒看懂一个操作</h1>
+    <p>全套 11 节快节奏原生实录（每节约 8 秒，静音配顶部步骤条），前 9 节同步内置于软件「新手引导」。</p>
+  </section>
+
+  <section class="guide-workbench" aria-label="课程目录与视频播放器">
+    <aside class="guide-sidebar" id="guide-nav" aria-label="课程列表"></aside>
+
+    <article class="guide-stage" id="guide-stage">
+      <div class="guide-stage-head">
+        <h2 id="guide-lesson-title">认识悬浮球</h2>
+        <span class="guide-step-counter" id="guide-step-counter">01 / 11</span>
+      </div>
+      <p class="guide-stage-sub" id="guide-lesson-sub">双击打开四叶草；拖到屏幕边缘松手缩成小 π。</p>
+
+      <div class="video-shell">
+        <video id="guide-video" controls muted loop playsinline preload="metadata"></video>
+      </div>
+
+      <div class="chapter-strip" id="guide-chapters" aria-label="本课章节跳转"></div>
+      <div class="guide-notes-grid" id="guide-notes"></div>
+
+      <div class="guide-location">
+        <span id="guide-location-text">软件入口：设置 → 外观与悬浮球 / 四叶草</span>
+        <div style="display:flex;gap:8px;">
+          <button type="button" class="btn btn-secondary btn-sm" id="guide-prev">上一课</button>
+          <button type="button" class="btn btn-primary btn-sm" id="guide-next">下一课</button>
+        </div>
+      </div>
+    </article>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-row">
+      <a class="brand" href="index.html"><span class="brand-orb" aria-hidden="true">π</span><span>返回 π助手官网首页</span></a>
+      <div class="footer-links">
+        <a href="index.html#redline">核心体验</a>
+        <a href="index.html#offline">本地离线</a>
+        <a href="index.html#install">下载安装</a>
+      </div>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,225 @@
+{
+  "version": 1,
+  "lessons": {
+    "orb": {
+      "file": "orb.mp4",
+      "chapters": [
+        {
+          "seconds": 0,
+          "title": "桌面常驻 π 球"
+        },
+        {
+          "seconds": 2.6,
+          "title": "双击原地展开四叶草"
+        },
+        {
+          "seconds": 5.4,
+          "title": "拖到边缘松手缩成小 π"
+        }
+      ],
+      "sourceBuild": "1.10 (327)",
+      "recordedAt": "2026-12-29T00:09:38Z",
+      "duration": 8.1
+    },
+    "clipboard": {
+      "file": "clipboard.mp4",
+      "chapters": [
+        {
+          "seconds": 0,
+          "title": "呼出加密剪贴板卡片栏"
+        },
+        {
+          "seconds": 2.6,
+          "title": "展开搜索即时过滤"
+        },
+        {
+          "seconds": 5.4,
+          "title": "双击或回车直接复用"
+        }
+      ],
+      "sourceBuild": "1.10 (327)",
+      "recordedAt": "2026-12-29T00:09:38Z",
+      "duration": 8.0
+    },
+    "independentShelf": {
+      "file": "independentShelf.mp4",
+      "chapters": [
+        {
+          "seconds": 0,
+          "title": "空架仅留一个 π 球"
+        },
+        {
+          "seconds": 2.6,
+          "title": "拖入文件原地长出极窄胶囊柱"
+        },
+        {
+          "seconds": 5.3,
+          "title": "悬停 0.15 秒向内展宽"
+        }
+      ],
+      "sourceBuild": "1.10 (327)",
+      "recordedAt": "2026-12-29T00:09:38Z",
+      "duration": 8.1
+    },
+    "cloverShelf": {
+      "file": "cloverShelf.mp4",
+      "chapters": [
+        {
+          "seconds": 0,
+          "title": "拖起文件，小 π 就近接驾"
+        },
+        {
+          "seconds": 2.6,
+          "title": "停顿展开四叶草分流"
+        },
+        {
+          "seconds": 5.4,
+          "title": "松手落入胶囊，原件可控"
+        }
+      ],
+      "sourceBuild": "1.10 (327)",
+      "recordedAt": "2026-12-29T00:09:38Z",
+      "duration": 8.1
+    },
+    "capture": {
+      "file": "capture.mp4",
+      "chapters": [
+        {
+          "seconds": 0,
+          "title": "打开随手记小窗"
+        },
+        {
+          "seconds": 2.5,
+          "title": "内置本地模型即时拆解"
+        },
+        {
+          "seconds": 5.3,
+          "title": "语义胶囊与红线核对"
+        }
+      ],
+      "sourceBuild": "1.10 (327)",
+      "recordedAt": "2026-12-29T00:09:38Z",
+      "duration": 8.1
+    },
+    "calendar": {
+      "file": "calendar.mp4",
+      "chapters": [
+        {
+          "seconds": 0,
+          "title": "月历定位与右侧详情"
+        },
+        {
+          "seconds": 2.8,
+          "title": "切换周视图掌控时间块"
+        },
+        {
+          "seconds": 5.4,
+          "title": "文书导入对照原文核对"
+        }
+      ],
+      "sourceBuild": "1.10 (327)",
+      "recordedAt": "2026-12-29T00:09:38Z",
+      "duration": 8.2
+    },
+    "ocr": {
+      "file": "ocr.mp4",
+      "chapters": [
+        {
+          "seconds": 0,
+          "title": "区域截图、长图与 OCR 取字"
+        },
+        {
+          "seconds": 2.8,
+          "title": "对照原图核对数字与日期"
+        },
+        {
+          "seconds": 5.4,
+          "title": "纯文本或表格格式按需复制"
+        }
+      ],
+      "sourceBuild": "1.10 (327)",
+      "recordedAt": "2026-12-29T00:09:38Z",
+      "duration": 8.0
+    },
+    "tools": {
+      "file": "tools.mp4",
+      "chapters": [
+        {
+          "seconds": 0,
+          "title": "四大法律费用确定性测算"
+        },
+        {
+          "seconds": 2.8,
+          "title": "法定期间与顺延参考推算"
+        },
+        {
+          "seconds": 5.4,
+          "title": "一键输出 A4 预估单入暂存架"
+        }
+      ],
+      "sourceBuild": "1.10 (327)",
+      "recordedAt": "2026-12-29T00:09:38Z",
+      "duration": 8.2
+    },
+    "connections": {
+      "file": "connections.mp4",
+      "chapters": [
+        {
+          "seconds": 0,
+          "title": "按需连接苹果与飞书日历"
+        },
+        {
+          "seconds": 2.8,
+          "title": "离线模型与零上云边界"
+        },
+        {
+          "seconds": 5.4,
+          "title": "原生皮肤随心切换"
+        }
+      ],
+      "sourceBuild": "1.10 (327)",
+      "recordedAt": "2026-12-29T00:09:38Z",
+      "duration": 8.2
+    },
+    "projects": {
+      "file": "projects.mp4",
+      "chapters": [
+        {
+          "seconds": 0,
+          "title": "项目与案件台账统一归口"
+        },
+        {
+          "seconds": 2.9,
+          "title": "番茄专注自动回填项目工时"
+        },
+        {
+          "seconds": 5.5,
+          "title": "一键复制周报与导出工时单"
+        }
+      ],
+      "sourceBuild": "1.10 (327)",
+      "recordedAt": "2026-12-29T00:09:38Z",
+      "duration": 8.2
+    },
+    "commandPalette": {
+      "file": "commandPalette.mp4",
+      "chapters": [
+        {
+          "seconds": 0,
+          "title": "按下 ⌘K 全域直达万物"
+        },
+        {
+          "seconds": 2.6,
+          "title": "输入 fee 350000 瞬算规费"
+        },
+        {
+          "seconds": 5.4,
+          "title": "输入 p 2026-05-01 +15d 推算期间"
+        }
+      ],
+      "sourceBuild": "1.10 (327)",
+      "recordedAt": "2026-12-29T00:09:38Z",
+      "duration": 8.2
+    }
+  }
+}

@@ -1,0 +1,202 @@
+/* ==========================================================================
+   π助手 Website Design Tokens — 1:1 Port of PaletteThemeSpec & InterfaceAppearance
+   4 live skins across 2 light + 2 dark families:
+     1. spatial-air   (空间净界 · 默认 · Apple/Spatial Light)
+     2. claude-paper  (人文纸墨 · Editorial Serif Warm Paper)
+     3. linear-dark   (精密暗仪 · Crisp Instrument Dark)
+     4. chambers      (庭审深海 · Legal Studio Deep Navy)
+   ========================================================================== */
+
+:root,
+html[data-skin="spatial-air"] {
+  color-scheme: light;
+  --skin-mode: light;
+  --bg: #f3f4f6;
+  --bg-ambient-a: #e4ecf4;
+  --bg-ambient-b: #f3f4f6;
+  --bg-ambient-c: #e3f0ea;
+  --surface: #ffffff;
+  --surface-tonal: #f0f2f5;
+  --surface-sidebar: #eceef2;
+  --surface-nav: rgba(245, 246, 248, 0.84);
+  --surface-selection: #e0ede8;
+  --border: #d8dce2;
+  --border-strong: #c4cad4;
+  --ink: #111114;
+  --ink-secondary: #505159;
+  --ink-muted: #5f636e;
+  --accent: #157f59;
+  --accent-soft: rgba(21, 127, 89, 0.11);
+  --accent-border: rgba(21, 127, 89, 0.28);
+  --danger: #b42318;
+  --danger-soft: rgba(180, 35, 24, 0.1);
+  --danger-border: rgba(180, 35, 24, 0.28);
+  --cta-bg: #111114;
+  --cta-ink: #ffffff;
+  --cta-bg-hover: #24262c;
+  --focus: #157f59;
+
+  --radius-card: 20px;
+  --radius-chrome: 14px;
+  --radius-control: 12px;
+  --radius-badge: 16px;
+  --radius-pill: 999px;
+
+  --shadow-window: 0 24px 60px rgba(15, 23, 42, 0.10), 0 4px 16px rgba(15, 23, 42, 0.05);
+  --shadow-card: 0 2px 10px rgba(15, 23, 42, 0.04);
+  --shadow-float: 0 14px 36px rgba(15, 23, 42, 0.12);
+  --rim-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.85);
+
+  --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei UI", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+  --font-heading: "SF Pro Rounded", ui-rounded, system-ui, -apple-system, "PingFang SC", "Hiragino Sans GB", sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+  --font-orb: ui-rounded, "SF Pro Rounded", system-ui, sans-serif;
+  --font-smoothing: auto;
+  --heading-weight: 650;
+
+  --ease-ui: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-snappy: cubic-bezier(0.2, 0, 0, 1);
+  --dur-fast: 160ms;
+  --dur-mid: 260ms;
+  --dur-skin: 240ms;
+}
+
+html[data-skin="claude-paper"] {
+  color-scheme: light;
+  --skin-mode: light;
+  --bg: #faf9f5;
+  --bg-ambient-a: #faf9f5;
+  --bg-ambient-b: #f6f4ec;
+  --bg-ambient-c: #f4efe4;
+  --surface: #ffffff;
+  --surface-tonal: #f0eee6;
+  --surface-sidebar: #f3f1e9;
+  --surface-nav: rgba(250, 249, 245, 0.88);
+  --surface-selection: #e7e4da;
+  --border: #e2dfd5;
+  --border-strong: #cfc9bc;
+  --ink: #141413;
+  --ink-secondary: #565550;
+  --ink-muted: #66635c;
+  --accent: #b84e2d;
+  --accent-soft: rgba(196, 90, 56, 0.10);
+  --accent-border: rgba(196, 90, 56, 0.30);
+  --danger: #b42318;
+  --danger-soft: rgba(180, 35, 24, 0.09);
+  --danger-border: rgba(180, 35, 24, 0.28);
+  --cta-bg: #141413;
+  --cta-ink: #faf9f5;
+  --cta-bg-hover: #2c2b28;
+  --focus: #b84e2d;
+
+  --radius-card: 16px;
+  --radius-chrome: 12px;
+  --radius-control: 10px;
+  --radius-badge: 14px;
+
+  --shadow-window: 0 22px 54px rgba(28, 25, 20, 0.09), 0 2px 10px rgba(28, 25, 20, 0.04);
+  --shadow-card: 0 1px 6px rgba(28, 25, 20, 0.04);
+  --shadow-float: 0 12px 32px rgba(28, 25, 20, 0.11);
+  --rim-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.7);
+
+  --font-heading: "Songti SC", "STSong", "Noto Serif CJK SC", Georgia, "Times New Roman", serif;
+  --font-orb: Georgia, "Times New Roman", "Songti SC", serif;
+  --font-smoothing: auto;
+  --heading-weight: 600;
+}
+
+html[data-skin="linear-dark"] {
+  color-scheme: dark;
+  --skin-mode: dark;
+  --bg: #0e0e10;
+  --bg-ambient-a: #131316;
+  --bg-ambient-b: #0e0e10;
+  --bg-ambient-c: #111115;
+  --surface: #161618;
+  --surface-tonal: #1d1d22;
+  --surface-sidebar: #131316;
+  --surface-nav: rgba(19, 19, 22, 0.84);
+  --surface-selection: #242638;
+  --border: #2b2b32;
+  --border-strong: #3c3d48;
+  --ink: #ededef;
+  --ink-secondary: #b8b8c2;
+  --ink-muted: #9899a6;
+  --accent: #99a2ff;
+  --accent-soft: rgba(153, 162, 255, 0.13);
+  --accent-border: rgba(153, 162, 255, 0.32);
+  --danger: #ff7b72;
+  --danger-soft: rgba(255, 123, 114, 0.14);
+  --danger-border: rgba(255, 123, 114, 0.34);
+  --cta-bg: #5e6ad2;
+  --cta-ink: #ffffff;
+  --cta-bg-hover: #6d78e0;
+  --focus: #99a2ff;
+
+  --radius-card: 10px;
+  --radius-chrome: 8px;
+  --radius-control: 6px;
+  --radius-badge: 6px;
+
+  --shadow-window: 0 28px 72px rgba(0, 0, 0, 0.56), 0 0 0 1px rgba(255, 255, 255, 0.06);
+  --shadow-card: 0 2px 12px rgba(0, 0, 0, 0.28);
+  --shadow-float: 0 18px 44px rgba(0, 0, 0, 0.54);
+  --rim-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.06);
+
+  --font-heading: system-ui, -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", sans-serif;
+  --font-orb: ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-smoothing: antialiased;
+  --heading-weight: 600;
+}
+
+html[data-skin="chambers"] {
+  color-scheme: dark;
+  --skin-mode: dark;
+  --bg: #0d131e;
+  --bg-ambient-a: #141f32;
+  --bg-ambient-b: #0d131e;
+  --bg-ambient-c: #111c2d;
+  --surface: #1d2531;
+  --surface-tonal: #253247;
+  --surface-sidebar: #141f32;
+  --surface-nav: rgba(20, 31, 50, 0.84);
+  --surface-selection: #263e62;
+  --border: #394a60;
+  --border-strong: #4d627d;
+  --ink: #eef3fa;
+  --ink-secondary: #c0c8d4;
+  --ink-muted: #9aa7b8;
+  --accent: #a3c8ff;
+  --accent-soft: rgba(163, 200, 255, 0.14);
+  --accent-border: rgba(163, 200, 255, 0.34);
+  --danger: #ff8d85;
+  --danger-soft: rgba(255, 141, 133, 0.14);
+  --danger-border: rgba(255, 141, 133, 0.34);
+  --cta-bg: #eef3fa;
+  --cta-ink: #0d131e;
+  --cta-bg-hover: #d8e7ff;
+  --focus: #a3c8ff;
+
+  --radius-card: 16px;
+  --radius-chrome: 12px;
+  --radius-control: 9px;
+  --radius-badge: 12px;
+
+  --shadow-window: 0 28px 72px rgba(4, 9, 18, 0.62), 0 0 0 1px rgba(163, 200, 255, 0.08);
+  --shadow-card: 0 2px 12px rgba(4, 9, 18, 0.32);
+  --shadow-float: 0 18px 44px rgba(4, 9, 18, 0.56);
+  --rim-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+
+  --font-heading: system-ui, -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", sans-serif;
+  --font-orb: Georgia, "Songti SC", serif;
+  --font-smoothing: antialiased;
+  --heading-weight: 620;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-fast: 0ms;
+    --dur-mid: 0ms;
+    --dur-skin: 0ms;
+  }
+}
