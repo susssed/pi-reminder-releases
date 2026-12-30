@@ -25,16 +25,18 @@ html[data-skin="spatial-air"] {
   --ink: #111114;
   --ink-secondary: #505159;
   --ink-muted: #5f636e;
-  --accent: #157f59;
-  --accent-soft: rgba(21, 127, 89, 0.11);
-  --accent-border: rgba(21, 127, 89, 0.28);
+  --accent: #116f4d;
+  --on-accent: #ffffff;
+  --accent-soft: rgba(17, 111, 77, 0.11);
+  --accent-border: rgba(17, 111, 77, 0.28);
   --danger: #b42318;
+  --on-danger: #ffffff;
   --danger-soft: rgba(180, 35, 24, 0.1);
   --danger-border: rgba(180, 35, 24, 0.28);
   --cta-bg: #111114;
   --cta-ink: #ffffff;
   --cta-bg-hover: #24262c;
-  --focus: #157f59;
+  --focus: #116f4d;
 
   --radius-card: 20px;
   --radius-chrome: 14px;
@@ -78,16 +80,18 @@ html[data-skin="claude-paper"] {
   --ink: #141413;
   --ink-secondary: #565550;
   --ink-muted: #66635c;
-  --accent: #b84e2d;
-  --accent-soft: rgba(196, 90, 56, 0.10);
-  --accent-border: rgba(196, 90, 56, 0.30);
+  --accent: #a14122;
+  --on-accent: #ffffff;
+  --accent-soft: rgba(161, 65, 34, 0.10);
+  --accent-border: rgba(161, 65, 34, 0.30);
   --danger: #b42318;
+  --on-danger: #ffffff;
   --danger-soft: rgba(180, 35, 24, 0.09);
   --danger-border: rgba(180, 35, 24, 0.28);
   --cta-bg: #141413;
   --cta-ink: #faf9f5;
   --cta-bg-hover: #2c2b28;
-  --focus: #b84e2d;
+  --focus: #a14122;
 
   --radius-card: 16px;
   --radius-chrome: 12px;
@@ -123,14 +127,16 @@ html[data-skin="linear-dark"] {
   --ink-secondary: #b8b8c2;
   --ink-muted: #9899a6;
   --accent: #99a2ff;
+  --on-accent: #0e0e10;
   --accent-soft: rgba(153, 162, 255, 0.13);
   --accent-border: rgba(153, 162, 255, 0.32);
   --danger: #ff7b72;
+  --on-danger: #0e0e10;
   --danger-soft: rgba(255, 123, 114, 0.14);
   --danger-border: rgba(255, 123, 114, 0.34);
   --cta-bg: #5e6ad2;
   --cta-ink: #ffffff;
-  --cta-bg-hover: #6d78e0;
+  --cta-bg-hover: #4e59c4;
   --focus: #99a2ff;
 
   --radius-card: 10px;
@@ -167,9 +173,11 @@ html[data-skin="chambers"] {
   --ink-secondary: #c0c8d4;
   --ink-muted: #9aa7b8;
   --accent: #a3c8ff;
+  --on-accent: #0d131e;
   --accent-soft: rgba(163, 200, 255, 0.14);
   --accent-border: rgba(163, 200, 255, 0.34);
   --danger: #ff8d85;
+  --on-danger: #0d131e;
   --danger-soft: rgba(255, 141, 133, 0.14);
   --danger-border: rgba(255, 141, 133, 0.34);
   --cta-bg: #eef3fa;

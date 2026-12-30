@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>π助手 · 日程有安排，文件有去处</title>
-<meta name="description" content="原生 macOS 效率与法律工作台：统一 π 液态胶囊与四叶草、硬截止红线保护、⌘K 规费与期间速算，内置本地模型识别零上云。">
+<title>π助手 2.1 · 日程有安排，文件有去处</title>
+<meta name="description" content="π助手 2.1 原生 macOS 法律与案头工作台：项目台账与红线雷达、动态变量片段、无感工时与访达文件关联、截图直通项目、聚焦搜索与深链，内置 2027 年官方调休与 89 期 LPR 报价，本机识别默认不上传原件。">
 <meta name="theme-color" content="#f3f4f6">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="tokens.css">
@@ -21,7 +21,9 @@
   </a>
 
   <nav class="nav-links" aria-label="主导航">
-    <a href="#redline">核心体验</a>
+    <a href="#whats-new">2.1 新特性</a>
+    <a href="#redline">红线保护</a>
+    <a href="#command">速算与工作流</a>
     <a href="#offline">本地离线</a>
     <a href="guide.html">8 秒实录</a>
   </nav>
@@ -41,11 +43,12 @@
   <!-- ==================== BEAT 1: ZERO-SCREENSHOT FLUID π STAGE ==================== -->
   <section class="hero wrap" aria-labelledby="hero-title">
     <div class="hero-copy">
+      <div class="hero-version-pill">π助手 2.1 · 内置 2027 官方调休与 89 期 LPR · 法院红线 Apple「工作」日历单写</div>
       <h1 id="hero-title">日程有安排，文件有去处</h1>
-      <p class="hero-sub">原生 macOS 效率与法律工作台 · 内置本地模型 · 识别零上云</p>
+      <p class="hero-sub">原生 macOS 法律与案头工作台 · 项目台账、无感工时、访达关联与动态片段 · 本机识别默认不上传原件</p>
       <div class="hero-cta">
         <a class="btn btn-primary" href="https://github.com/susssed/pi-reminder-releases/releases/latest" target="_blank" rel="noopener noreferrer">下载 macOS 正式版 ↗</a>
-        <a class="btn btn-ghost" href="guide.html">观看 8 秒操作实录 →</a>
+        <a class="btn btn-ghost" href="#whats-new">查看 2.1 更新亮点 →</a>
       </div>
     </div>
 
@@ -84,14 +87,14 @@
             <button type="button" class="fluid-mini-btn" id="fluid-clear">清空还原</button>
           </div>
         </div>
-      </div>
 
-      <div class="fluid-clover" id="fluid-clover" aria-label="四叶草分流菜单">
-        <button type="button" class="petal" data-clover="copy"><strong>复制暂存</strong><small>保留原件</small></button>
-        <button type="button" class="petal" data-clover="cut"><strong>剪切暂存</strong><small>停留确认</small></button>
-        <button type="button" class="petal" data-clover="schedule"><strong>识别日程</strong><small>核对入历</small></button>
-        <button type="button" class="petal" data-clover="tools"><strong>文件工具</strong><small>合拆转换</small></button>
-        <span class="clover-hub" aria-hidden="true">π</span>
+        <div class="fluid-clover" id="fluid-clover" aria-label="四叶草分流菜单">
+          <button type="button" class="petal" data-clover="copy"><strong>复制暂存</strong><small>保留原件</small></button>
+          <button type="button" class="petal" data-clover="cut"><strong>剪切暂存</strong><small>停留确认</small></button>
+          <button type="button" class="petal" data-clover="schedule"><strong>识别日程</strong><small>核对入历</small></button>
+          <button type="button" class="petal" data-clover="tools"><strong>文件工具</strong><small>合拆转换</small></button>
+          <span class="clover-hub" aria-hidden="true">π</span>
+        </div>
       </div>
 
       <div class="fluid-dock" role="group" aria-label="切换流体状态">
@@ -100,6 +103,70 @@
         <button type="button" data-fluid-mode="expanded" aria-pressed="false">悬停展宽</button>
         <button type="button" data-fluid-mode="clover" aria-pressed="false">四叶草分流</button>
       </div>
+    </div>
+  </section>
+
+  <!-- ==================== BEAT 1.5: 2.1 RELEASE HIGHLIGHTS ==================== -->
+  <section class="beat wrap reveal" id="whats-new" aria-labelledby="whats-new-title">
+    <div class="beat-head">
+      <h2 id="whats-new-title">2.1 升级亮点：更稳、更顺手、各归其案</h2>
+      <p>围绕律师办案的真实高频环节打磨：项目台账、文本复用、截图取证与底层响应速度同步提升。</p>
+    </div>
+
+    <div class="release-grid">
+      <article class="release-card">
+        <div class="release-card-head">
+          <span class="release-tag">项目与案件台账</span>
+          <span class="release-meta">PDF / XLSX / MD</span>
+        </div>
+        <h3>红线雷达、阶段模板与双口径账单</h3>
+        <p>跨案红线雷达集中标出近期开庭与法定截止；内置诉讼、非诉标准阶段里程碑模板；文书导入自动匹配候选案件，始终由律师确认绑定，绝不误绑。支持按月或按客户出具工时与费用总账单，区分客户版与内部版双口径，可导出分页 PDF、XLSX 与 Markdown。</p>
+      </article>
+
+      <article class="release-card">
+        <div class="release-card-head">
+          <span class="release-tag">动态变量片段</span>
+          <span class="release-meta">快捷填表</span>
+        </div>
+        <h3>日期、剪贴板与案卷字段随调随填</h3>
+        <p>常用函件、收件回执与报备模板支持内置日期、时间、当前剪贴板变量及自定义占位符。触发片段时弹出轻量填表小窗，可直接引用当前所选项目案号及已解锁的常用主体资料，免去反复切窗核对与手打。</p>
+      </article>
+
+      <article class="release-card">
+        <div class="release-card-head">
+          <span class="release-tag">截图与录屏直通</span>
+          <span class="release-meta">OCR · 脱敏 · 长图</span>
+        </div>
+        <h3>取证截图与录屏直接落入指定项目</h3>
+        <p>区域截图、OCR 取字、敏感信息遮挡脱敏与 MP4／GIF 闪录完成后，可直接存入指定项目暂存架或送入文书核对流程。滚动长截图新增断帧兜底机制，遇到异步加载页面也能平稳接续并按需多格式输出。</p>
+      </article>
+
+      <article class="release-card">
+        <div class="release-card-head">
+          <span class="release-tag">无感工时与文件关联</span>
+          <span class="release-meta">原件不动 · 确认入账</span>
+        </div>
+        <h3>活跃时间线自动记账，访达文件双向归案</h3>
+        <p>可按需开启本机无感工时时间线，自动梳理活跃窗口时段（默认关闭，随时暂停并支持隐私应用排除），经律师核对认领后再计入项目工时。在访达中右键「π 关联到项目…」即可为任意文件或文件夹建立双向关联，不改动也不挪动原件。</p>
+      </article>
+
+      <article class="release-card">
+        <div class="release-card-head">
+          <span class="release-tag">系统直达与权威历表</span>
+          <span class="release-meta">2027 调休 · 89 期 LPR</span>
+        </div>
+        <h3>聚焦搜索与深链直达，最新历表开箱即用</h3>
+        <p>支持在「设置 → 系统集成」中按需开启 macOS 聚焦搜索（Spotlight，默认关闭）直接查找项目、任务与提醒，也可用 <code>pireminder://</code> 链接从笔记、邮件或外部工具直达对应案件与事项。同步内置 2025—2027 年国务院放假调休安排与截至 2026 年 12 月 21 日的 89 期人民银行 LPR 报价。</p>
+      </article>
+
+      <article class="release-card">
+        <div class="release-card-head">
+          <span class="release-tag">底层稳健与大账本提速</span>
+          <span class="release-meta">本机优先 · 流畅响应</span>
+        </div>
+        <h3>大账本与多年日历依旧轻快跟手</h3>
+        <p>底层并发与索引全面提速，核心检索、筛选与日历聚合在万条样本基准下依然保持轻快响应。继续坚守法院程序节点仅走 Apple「工作」日历单写边界，全部案卷、工时与草稿数据留在你的 Mac 本机。</p>
+      </article>
     </div>
   </section>
 
@@ -144,30 +211,34 @@
     </div>
   </section>
 
-  <!-- ==================== BEAT 3: ⌘K SPOTLIGHT + 3 HIGH-FREQUENCY SLICES ==================== -->
+  <!-- ==================== BEAT 3: ⌘K SPOTLIGHT + 4 HIGH-FREQUENCY SLICES ==================== -->
   <section class="beat wrap reveal" id="command" aria-labelledby="cmd-title">
     <div class="beat-head">
-      <h2 id="cmd-title">按一下 ⌘K，算费、推期、直达万物</h2>
-      <p>不必切窗口，把最高频的案头动作收进一块玻璃条。</p>
+      <h2 id="cmd-title">按一下 ⌘K，算费、推期、填模板顺手完成</h2>
+      <p>不必来回切窗口，把诉讼费、律师费上限、LPR 利息、法定期间与动态片段收在一处。</p>
     </div>
 
     <div class="slice-switch" role="tablist" aria-label="切换高频特写">
-      <button type="button" class="slice-pill" role="tab" aria-selected="true" data-slice="omnibox">⌘K 速算与胶囊</button>
-      <button type="button" class="slice-pill" role="tab" aria-selected="false" data-slice="projects">项目工时台账</button>
-      <button type="button" class="slice-pill" role="tab" aria-selected="false" data-slice="scan">截图取字与隐私卡</button>
+      <button type="button" class="slice-pill" role="tab" aria-selected="true" data-slice="omnibox">⌘K 规费与期间速算</button>
+      <button type="button" class="slice-pill" role="tab" aria-selected="false" data-slice="projects">项目与案件台账</button>
+      <button type="button" class="slice-pill" role="tab" aria-selected="false" data-slice="snippets">动态变量片段</button>
+      <button type="button" class="slice-pill" role="tab" aria-selected="false" data-slice="scan">截图直通项目</button>
     </div>
 
     <div class="spotlight-stage">
       <!-- Slice 1: Live ⌘K Bar -->
       <div class="slice-pane" data-slice-pane="omnibox">
         <div class="cmd-input-box">
-          <span class="cmd-badge" id="live-cmd-badge">费用速算</span>
+          <span class="cmd-badge" id="live-cmd-badge">诉讼费速算</span>
           <input type="text" id="live-cmd-input" value="fee 350000" autocomplete="off" spellcheck="false" aria-label="输入 ⌘K 快捷指令体验">
         </div>
         <div class="cmd-output" id="live-cmd-output" aria-live="polite"></div>
         <div class="cmd-presets">
-          <button type="button" data-cmd-fill="fee 350000">fee 350000</button>
-          <button type="button" data-cmd-fill="p 2026-05-01 +15d">p 2026-05-01 +15d</button>
+          <button type="button" data-cmd-fill="fee 350000">诉讼费 · fee 350000</button>
+          <button type="button" data-cmd-fill="lawyer 1200000">风险代理上限 · lawyer 1200000</button>
+          <button type="button" data-cmd-fill="lpr 500000 180 3.0">LPR 单利 · lpr 500000 180 3.0</button>
+          <button type="button" data-cmd-fill="p 2026-01-31 +1m">月末推期 · p 2026-01-31 +1m</button>
+          <button type="button" data-cmd-fill="p 2026-05-01 +15d">上诉推期 · p 2026-05-01 +15d</button>
           <button type="button" data-cmd-fill="> 明天15:00 核对证据 #2026民初108号 @等待法院">语义胶囊拆解</button>
         </div>
       </div>
@@ -175,36 +246,81 @@
       <!-- Slice 2: Project Billing Close-Up -->
       <div class="slice-pane" data-slice-pane="projects" hidden>
         <div class="project-closeup">
+          <div class="radar-banner">
+            <span class="radar-dot" aria-hidden="true"></span>
+            <span><strong>跨案红线雷达：</strong>未来 7 日内 2 项硬截止（星河物流案一审开庭、海川建设案举证届满）</span>
+          </div>
           <div class="proj-row">
             <div class="proj-row-top">
               <strong>星河物流运输合同纠纷 · L26-108</strong>
-              <span>10.50 h / 40 h · ¥18,900</span>
+              <span>诉讼一审 · 举证阶段 · 10.50 h / 40 h</span>
             </div>
             <div class="proj-bar"><div class="proj-fill" style="width:26%;"></div></div>
+            <div class="proj-milestones">
+              <span class="ms-chip is-done">✓ 立案受理</span>
+              <span class="ms-chip is-done">✓ 财产保全</span>
+              <span class="ms-chip is-now">● 举证交换</span>
+              <span class="ms-chip">开庭审理</span>
+            </div>
           </div>
           <div class="proj-row">
             <div class="proj-row-top">
               <strong>明远科技常年法律顾问 · N26-019</strong>
-              <span>13.00 h / 60 h · ¥19,500</span>
+              <span>非诉专项 · 13.00 h / 60 h · ¥19,500</span>
             </div>
             <div class="proj-bar"><div class="proj-fill" style="width:22%;"></div></div>
+            <div class="proj-milestones">
+              <span class="ms-chip is-done">✓ 尽调清单</span>
+              <span class="ms-chip is-now">● 合同审改</span>
+              <span class="ms-chip">月度账单（客户版 / 内部版）</span>
+            </div>
           </div>
-          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;font-size:13px;color:var(--ink-secondary);">
-            <span>支持 Excel／WPS 案件表导入，番茄专注自动回填工时。</span>
-            <a href="guide.html#projects" style="color:var(--accent);font-weight:600;">看 8 秒项目实录 →</a>
+          <div class="slice-footnote">
+            <span>文书导入自动匹配归案（律师确认绑定、不误绑），按月／按客户导出分页 PDF、XLSX 与 Markdown 总账单。</span>
+            <a href="guide.html#projects" class="slice-link">看 8 秒项目实录 →</a>
           </div>
         </div>
       </div>
 
-      <!-- Slice 3: Optical Scan + Clipboard Close-Up -->
+      <!-- Slice 3: Clipboard Dynamic Variable Snippets -->
+      <div class="slice-pane" data-slice-pane="snippets" hidden>
+        <div class="snippet-closeup">
+          <div class="snippet-tabs" role="group" aria-label="切换动态变量片段示例">
+            <button type="button" data-snippet-tpl="receipt" aria-pressed="true">材料收件回执</button>
+            <button type="button" data-snippet-tpl="hearing" aria-pressed="false">开庭进展报备</button>
+          </div>
+          <div class="snippet-fields">
+            <label class="snippet-field">
+              <span>当前项目案号（自动引用）</span>
+              <input type="text" id="snippet-case" value="（2026）粤0304民初108号" autocomplete="off">
+            </label>
+            <label class="snippet-field">
+              <span>自定义占位符 · 对方／法院</span>
+              <input type="text" id="snippet-target" value="深圳市福田区人民法院" autocomplete="off">
+            </label>
+          </div>
+          <div class="snippet-preview" id="snippet-preview" aria-live="polite"></div>
+          <div class="slice-footnote">
+            <span>支持 <code>{{date}}</code>、<code>{{time}}</code>、<code>{{clipboard}}</code> 及自定义占位符，快捷填表小窗直接联动已选项目与已解锁常用主体信息。</span>
+            <a href="guide.html#clipboard" class="slice-link">看剪贴板实录 →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slice 4: Optical Scan + Direct to Project -->
       <div class="slice-pane" data-slice-pane="scan" hidden>
         <div class="scan-closeup">
           <span class="scan-beam" aria-hidden="true"></span>
           <div class="scan-doc">
-            <div style="font-size:12px;color:var(--ink-muted);margin-bottom:6px;">区域取字 · 滚动长图 · MP4／GIF 闪录（桌面卡片自动隐身）</div>
+            <div class="scan-meta">区域取字 · 敏感脱敏 · 滚动长图（断帧兜底） · MP4／GIF 闪录（默认保留画面中可见的桌面卡片与浮窗，录制前请移开或收起含敏感信息的窗口）</div>
             <div>案号：<mark>（2026）粤0304民初108号</mark></div>
             <div>开庭时间：<mark>2026年11月6日 09:30</mark> · 第三审判庭</div>
-            <div>识别结果自动进入本机加密剪贴板，支持纯文本与表格直贴。</div>
+            <div>证件号：<span class="redact-bar" aria-label="已遮挡脱敏">4403041990●●●●1234</span>（脱敏标注后再交付）</div>
+          </div>
+          <div class="scan-route-bar">
+            <span class="scan-route-pill">→ 存入项目暂存架 · 星河物流案</span>
+            <span class="scan-route-pill">→ 送入文书核对</span>
+            <span class="scan-route-pill">PNG / PDF / 纯文本 / 表格</span>
           </div>
         </div>
       </div>
@@ -214,8 +330,8 @@
   <!-- ==================== BEAT 4: LOCAL MODEL · ZERO-CLOUD OFFLINE ENGINE ==================== -->
   <section class="beat wrap reveal" id="offline" aria-labelledby="offline-title">
     <div class="beat-head">
-      <h2 id="offline-title">内置本地模型，识别零上云</h2>
-      <p>断网也能整理随手记与提取文书，原件绝不离开你的 Mac。</p>
+      <h2 id="offline-title">内置本地模型，默认不上传原件</h2>
+      <p>断网也能整理随手记与提取文书，本机识别默认不上传原件；云端 OCR 仅在当次授权后上传。</p>
     </div>
 
     <div class="offline-stage">
@@ -265,7 +381,7 @@
   <section class="beat wrap reveal" id="install" aria-labelledby="install-title">
     <div class="finish-box">
       <h2 id="install-title">把重要的日子，安放妥当</h2>
-      <p>Apple 芯片 Mac · macOS 14 及以上 · 整库可随时本机备份补回</p>
+      <p>π助手 2.1 · Apple 芯片 Mac · macOS 14 及以上 · 内置 2027 调休与 89 期 LPR · 支持核心效率库、文书规则与项目／暂存数据本机一键备份补回</p>
       <div class="finish-cta">
         <a class="btn btn-primary" href="https://github.com/susssed/pi-reminder-releases/releases/latest" target="_blank" rel="noopener noreferrer">下载 macOS 正式版 ↗</a>
         <a class="btn btn-secondary" href="guide.html">进入 11 节 8 秒实录中心</a>
@@ -290,11 +406,12 @@
         <summary>进阶与边界说明：本机 MCP V2 接口、文件安全与常见问题</summary>
         <div class="quiet-fold-body">
           <div>
-            <strong>本机 MCP Slim V2（可选，面向 Codex / Claude Code）：</strong>纯本机 stdio 通信，默认 6 个精简原语，支持 <code>dry_run</code> 预览；法院开庭、举证、上诉与保全续封触发 <code>court_apple_chain_only</code> 硬门禁。
+            <strong>本机 MCP Slim V2（可选，面向 Codex / Claude Code）：</strong>纯本机 stdio 通信，默认 8 个精简原语，支持 <code>dry_run</code> 预览；法院开庭、举证、上诉与保全续封触发 <code>court_apple_chain_only</code> 硬门禁。
             <pre><code>codex mcp add pi_reminder -- '/Applications/π助手.app/Contents/MacOS/pi-reminder' mcp</code></pre>
           </div>
           <div>
-            · 文书识别、期间推算与费用测算均为辅助候选，须对照原文人工核对。<br>
+            · 文书识别、期间推算与费用测算均为辅助候选，须对照原文人工核对；文书归案须由律师确认绑定。<br>
+            · 法院开庭、举证、上诉与保全续封节点坚守 Apple「工作」日历单写边界，不跨链重复写入。<br>
             · 结案盘点仅操作纯本机项，外部已同步日历隔离为只读；直投胶囊默认复制不删原件。
           </div>
         </div>

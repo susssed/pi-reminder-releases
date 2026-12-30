@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>8 秒新手实录 · π助手</title>
-<meta name="description" content="π助手 1.10 快节奏实录教程：每节 8 秒左右，静音配顶部步骤条与章节跳转，涵盖软件内置 9 节主课与 2 节进阶专题。">
+<title>8 秒新手实录 · π助手 2.1</title>
+<meta name="description" content="π助手 2.1 快节奏实录教程：每节 8 秒左右，静音配顶部步骤条与章节跳转，涵盖软件内置 9 节主课与 2 节进阶专题。">
 <meta name="theme-color" content="#f3f4f6">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="tokens.css">
@@ -26,13 +26,13 @@ window.PI_GUIDE_LESSONS = [
   {
     id: 'clipboard',
     group: 'App 内置 9 节主课',
-    title: '剪贴板与常用信息',
-    subtitle: '检索近期复制内容，调用常用主体连填队列。',
+    title: '剪贴板与动态变量片段',
+    subtitle: '检索近期复制内容，调用动态变量片段与常用主体连填。',
     location: '顶栏 → 剪贴板；四叶草 → 悬浮剪贴板卡片栏',
     chapters: [{ seconds: 0, title: '呼出加密剪贴板卡片栏' }, { seconds: 2.6, title: '展开搜索即时筛选' }, { seconds: 5.4, title: '双击或回车直接复用' }],
     notes: [
-      ['按需开启记录', '设置 → 剪贴板开启后才记录新复制内容，支持随时暂停与排除密码管理器。'],
-      ['自动粘贴或 ⌘V', '已允许辅助功能时可自动粘贴；否则点目标框按 ⌘V，历史记录保持不变。']
+      ['动态变量与快捷填表（2.1）', '片段支持内置日期、时间、剪贴板变量及自定义占位符，呼出填表小窗可直接引用当前项目与已解锁常用主体信息。'],
+      ['按需记录与隐私排除', '设置 → 剪贴板开启后才记录新复制内容，支持随时暂停与排除密码管理器；无辅助功能权限时按 ⌘V 粘贴。']
     ]
   },
   {
@@ -86,13 +86,13 @@ window.PI_GUIDE_LESSONS = [
   {
     id: 'ocr',
     group: 'App 内置 9 节主课',
-    title: 'OCR 取字与截图',
-    subtitle: '区域截图、滚动长图、框选取字与 MP4/GIF 闪录。',
+    title: 'OCR 取字、脱敏与截图直通',
+    subtitle: '区域截图、断帧兜底滚动长图、敏感脱敏、闪录直入指定项目。',
     location: '工具 → 截图取字；四叶草 → OCR 取字',
     chapters: [{ seconds: 0, title: '启动区域截图、长图与 OCR 取字' }, { seconds: 2.8, title: '对照原图核对数字与日期' }, { seconds: 5.4, title: '纯文本或表格格式按需复制' }],
     notes: [
-      ['数字对照原图', '姓名、金额、案号与换行核对后再使用，支持纯文本与表格复制。'],
-      ['隐私边界清晰', '桌面卡片录屏自动排除；云端 OCR 仅在当次授权后上传。']
+      ['截图与录屏直通项目（2.1）', '截图、OCR、遮挡脱敏与 MP4／GIF 录屏完成后可直接存入指定项目暂存架或送入文书核对；长截图新增断帧兜底。'],
+      ['数字对照与隐私边界', '姓名、金额与案号对照原图核对后再用；录屏默认保留画面中可见的桌面卡片与浮窗，录制前请移开或收起含敏感信息的窗口；本机识别默认不上传原件，云端 OCR 仅在当次授权后上传。']
     ]
   },
   {
@@ -103,7 +103,7 @@ window.PI_GUIDE_LESSONS = [
     location: '顶栏 → 工具；四叶草 → 实用工具',
     chapters: [{ seconds: 0, title: '四大法律费用确定性测算' }, { seconds: 2.8, title: '法定期间与顺延参考推算' }, { seconds: 5.4, title: '一键输出 A4 预估单入暂存架' }],
     notes: [
-      ['分类独立核算', '过程表同步写入纯文本与 HTML 表格剪贴板，贴进 Word 零乱码。'],
+      ['权威历表与分类独立核算', '内置 2025—2027 年国务院放假调休安排与截至 2026 年 12 月共 89 期人民银行 LPR 报价；测算过程表同步写入纯文本与表格剪贴板，贴进 Word 零乱码。'],
       ['原件不动', '多 PDF 合并、拆页、图片转 PDF 与重命名均保留原文件。']
     ]
   },
@@ -121,26 +121,26 @@ window.PI_GUIDE_LESSONS = [
   },
   {
     id: 'projects',
-    group: '1.10 网页进阶专题',
-    title: '项目台账与工时单',
-    subtitle: 'Excel／WPS 案件表导入，专注回填工时并一键出周报。',
-    location: '顶栏 → 项目 / 番茄专注 / 摘要与回顾',
+    group: '2.1 网页进阶专题',
+    title: '项目与案件台账、双口径账单',
+    subtitle: '跨案红线雷达、无感工时认领、访达文件双向关联与 PDF／XLSX／MD 总账单。',
+    location: '顶栏 → 项目 / 番茄专注 / 摘要与回顾；访达右键 → π 关联到项目…',
     chapters: [{ seconds: 0, title: '项目与案件台账统一归口' }, { seconds: 2.9, title: '番茄专注自动回填项目工时' }, { seconds: 5.5, title: '一键复制周报与导出工时单' }],
     notes: [
-      ['专注防串账', '单段专注按场次幂等回填项目；中途转案自动进「归属待核」。'],
-      ['顺延不碰红线', '摘要页批量处理普通逾期待办时，硬截止红线与外部日历保持不动。']
+      ['红线雷达、无感工时与文件关联（2.1）', '集中预览跨案红线与阶段里程碑；可按需开启本机无感工时时间线，审核认领后再入账；在访达右键「π 关联到项目…」可为文件建立双向关联而不改原件。'],
+      ['确认归案与双口径账单', '文书导入自动推荐候选项目，须由律师确认绑定、绝不误绑；支持按月／按客户导出客户版与内部版分页 PDF、Excel、Markdown 总账单，中途转案进「归属待核」。']
     ]
   },
   {
     id: 'commandPalette',
-    group: '1.10 网页进阶专题',
-    title: '⌘K 全域智能指挥舱',
-    subtitle: '搜功能、案号与暂存文件，敲命令瞬算规费与期间。',
-    location: '任意窗口按下 ⌘K',
-    chapters: [{ seconds: 0, title: '按下 ⌘K 全域直达万物' }, { seconds: 2.6, title: '输入 fee 350000 瞬算规费' }, { seconds: 5.4, title: '输入 p 2026-05-01 +15d 推算期间' }],
+    group: '2.1 网页进阶专题',
+    title: '⌘K 快捷搜索与规费期间速算',
+    subtitle: '搜功能、案号与暂存文件，配合聚焦搜索与系统深链直达项目并瞬算规费期间。',
+    location: '任意窗口按下 ⌘K；macOS 聚焦搜索（Spotlight）与 pireminder:// 深链',
+    chapters: [{ seconds: 0, title: '按下 ⌘K 快速定位各项工具' }, { seconds: 2.6, title: '输入 fee 350000 瞬算规费' }, { seconds: 5.4, title: '输入 p 2026-05-01 +15d 推算期间' }],
     notes: [
-      ['四类快捷指令', '支持 > 记任务、f 25 开专注、p 日期 +15d、fee 金额 速算规费。'],
-      ['键盘流直达', '↑↓ 选择、⌘1–⌘9 编号直达，期间草稿默认只存本机。']
+      ['常用快捷指令', '支持 > 记任务、f 25 开专注、p 日期 +15d 推期、fee 金额 速算规费；均先留本机草稿待核对。'],
+      ['聚焦搜索与深链直达（2.1）', 'macOS 聚焦搜索（Spotlight）默认关闭，可在「设置 → 系统集成」按需开启以直搜项目、任务与提醒；也可用 pireminder:// 链接从外部笔记或邮件一键跳回对应事项。核心检索、筛选与日历聚合在万条样本基准下依然跟手。']
     ]
   }
 ];
@@ -157,7 +157,8 @@ window.PI_GUIDE_LESSONS = [
   </a>
 
   <nav class="nav-links" aria-label="主导航">
-    <a href="index.html#redline">核心体验</a>
+    <a href="index.html#whats-new">2.1 新特性</a>
+    <a href="index.html#redline">红线保护</a>
     <a href="index.html#offline">本地离线</a>
     <a href="guide.html" aria-current="page">8 秒实录</a>
   </nav>
@@ -180,6 +181,9 @@ window.PI_GUIDE_LESSONS = [
   </section>
 
   <section class="guide-workbench" aria-label="课程目录与视频播放器">
+    <div class="lesson-anchors" aria-hidden="true">
+      <span id="orb"></span><span id="clipboard"></span><span id="independentShelf"></span><span id="cloverShelf"></span><span id="capture"></span><span id="calendar"></span><span id="ocr"></span><span id="tools"></span><span id="connections"></span><span id="projects"></span><span id="commandPalette"></span>
+    </div>
     <aside class="guide-sidebar" id="guide-nav" aria-label="课程列表"></aside>
 
     <article class="guide-stage" id="guide-stage">

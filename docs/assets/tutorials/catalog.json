@@ -17,7 +17,6 @@
           "title": "拖到边缘松手缩成小 π"
         }
       ],
-      "sourceBuild": "1.10 (327)",
       "recordedAt": "2026-12-29T00:09:38Z",
       "duration": 8.1
     },
@@ -37,7 +36,6 @@
           "title": "双击或回车直接复用"
         }
       ],
-      "sourceBuild": "1.10 (327)",
       "recordedAt": "2026-12-29T00:09:38Z",
       "duration": 8.0
     },
@@ -57,7 +55,6 @@
           "title": "悬停 0.15 秒向内展宽"
         }
       ],
-      "sourceBuild": "1.10 (327)",
       "recordedAt": "2026-12-29T00:09:38Z",
       "duration": 8.1
     },
@@ -77,7 +74,6 @@
           "title": "松手落入胶囊，原件可控"
         }
       ],
-      "sourceBuild": "1.10 (327)",
       "recordedAt": "2026-12-29T00:09:38Z",
       "duration": 8.1
     },
@@ -97,7 +93,6 @@
           "title": "语义胶囊与红线核对"
         }
       ],
-      "sourceBuild": "1.10 (327)",
       "recordedAt": "2026-12-29T00:09:38Z",
       "duration": 8.1
     },
@@ -117,7 +112,6 @@
           "title": "文书导入对照原文核对"
         }
       ],
-      "sourceBuild": "1.10 (327)",
       "recordedAt": "2026-12-29T00:09:38Z",
       "duration": 8.2
     },
@@ -137,7 +131,6 @@
           "title": "纯文本或表格格式按需复制"
         }
       ],
-      "sourceBuild": "1.10 (327)",
       "recordedAt": "2026-12-29T00:09:38Z",
       "duration": 8.0
     },
@@ -157,7 +150,6 @@
           "title": "一键输出 A4 预估单入暂存架"
         }
       ],
-      "sourceBuild": "1.10 (327)",
       "recordedAt": "2026-12-29T00:09:38Z",
       "duration": 8.2
     },
@@ -177,7 +169,6 @@
           "title": "原生皮肤随心切换"
         }
       ],
-      "sourceBuild": "1.10 (327)",
       "recordedAt": "2026-12-29T00:09:38Z",
       "duration": 8.2
     },
@@ -197,7 +188,6 @@
           "title": "一键复制周报与导出工时单"
         }
       ],
-      "sourceBuild": "1.10 (327)",
       "recordedAt": "2026-12-29T00:09:38Z",
       "duration": 8.2
     },
@@ -206,7 +196,7 @@
       "chapters": [
         {
           "seconds": 0,
-          "title": "按下 ⌘K 全域直达万物"
+          "title": "按下 ⌘K 快速定位各项工具"
         },
         {
           "seconds": 2.6,
@@ -217,7 +207,6 @@
           "title": "输入 p 2026-05-01 +15d 推算期间"
         }
       ],
-      "sourceBuild": "1.10 (327)",
       "recordedAt": "2026-12-29T00:09:38Z",
       "duration": 8.2
     }
