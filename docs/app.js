@@ -627,7 +627,7 @@
     let offlineOn = true;
     const samples = {
       summons: {
-        inHtml: `<small>输入原件（仅停留本机）</small><strong>星河物流_开庭传票.pdf</strong><p>本机 OCR 直接读取文字层与扫描页，无需配置 API Key。</p>`,
+        inHtml: `<small>输入原件（仅停留本机）</small><strong>星河物流_开庭传票.pdf</strong><p>本机离线 PP-OCRv5 与文字层直接读取，覆盖 27 类法院文书规则，无需配置 API Key。</p>`,
         outHtml: `<small>输出待核对草稿</small><strong>11 月 6 日 09:30 · 第三审判庭</strong><p>案号 （2026）粤0304民初108号 · 需人工核对后写入日历。</p>`
       },
       note: {
